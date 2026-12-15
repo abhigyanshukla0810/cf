@@ -6,7 +6,7 @@
 
 | Total Problems | Topics |
 |---|---|
-| 298 | 23 |
+| 299 | 23 |
 
 ---
 
@@ -28,7 +28,7 @@
 - [greedy](#greedy) (62)
 - [hashing](#hashing) (2)
 - [implementation](#implementation) (141)
-- [math](#math) (102)
+- [math](#math) (103)
 - [number theory](#number-theory) (15)
 - [probabilities](#probabilities) (1)
 - [schedules](#schedules) (2)
@@ -465,6 +465,7 @@
 | 1A | [Theatre Square](https://codeforces.com/contest/1/problem/A) | 1000 | [C++17 (GCC 7-32)](https://github.com/abhigyanshukla0810/cf/blob/HEAD/1/A%20-%20Theatre%20Square/solution.cpp) |
 | 4A | [Watermelon](https://codeforces.com/contest/4/problem/A) | 800 | [GNU C11](https://github.com/abhigyanshukla0810/cf/blob/HEAD/4/A%20-%20Watermelon/solution.c) |
 | 9A | [Die Roll](https://codeforces.com/contest/9/problem/A) | 800 | [C++17 (GCC 7-32)](https://github.com/abhigyanshukla0810/cf/blob/HEAD/9/A%20-%20Die%20Roll/solution.cpp) |
+| 39D | [Cubical Planet](https://codeforces.com/contest/39/problem/D) | 1100 | [C++17 (GCC 7-32)](https://github.com/abhigyanshukla0810/cf/blob/HEAD/39/D%20-%20Cubical%20Planet/solution.cpp) |
 | 47A | [Triangular numbers](https://codeforces.com/contest/47/problem/A) | 800 | [C++17 (GCC 7-32)](https://github.com/abhigyanshukla0810/cf/blob/HEAD/47/A%20-%20Triangular%20numbers/solution.cpp) |
 | 50A | [Domino piling](https://codeforces.com/contest/50/problem/A) | 800 | [GNU C11](https://github.com/abhigyanshukla0810/cf/blob/HEAD/50/A%20-%20Domino%20piling/solution.c) |
 | 65A | [Harry Potter and Three Spells](https://codeforces.com/contest/65/problem/A) | 1800 | [C++17 (GCC 7-32)](https://github.com/abhigyanshukla0810/cf/blob/HEAD/65/A%20-%20Harry%20Potter%20and%20Three%20Spells/solution.cpp) |
