@@ -6,7 +6,7 @@
 
 | Total Problems | Topics |
 |---|---|
-| 303 | 23 |
+| 304 | 23 |
 
 ---
 
@@ -27,7 +27,7 @@
 - [graph matchings](#graph-matchings) (1)
 - [greedy](#greedy) (63)
 - [hashing](#hashing) (2)
-- [implementation](#implementation) (143)
+- [implementation](#implementation) (144)
 - [math](#math) (104)
 - [number theory](#number-theory) (15)
 - [probabilities](#probabilities) (1)
@@ -334,6 +334,7 @@
 | 63A | [Sinking Ship](https://codeforces.com/contest/63/problem/A) | 900 | [C++17 (GCC 7-32)](https://github.com/abhigyanshukla0810/cf/blob/HEAD/63/A%20-%20Sinking%20Ship/solution.cpp) |
 | 65A | [Harry Potter and Three Spells](https://codeforces.com/contest/65/problem/A) | 1800 | [C++17 (GCC 7-32)](https://github.com/abhigyanshukla0810/cf/blob/HEAD/65/A%20-%20Harry%20Potter%20and%20Three%20Spells/solution.cpp) |
 | 69A | [Young Physicist](https://codeforces.com/contest/69/problem/A) | 1000 | [C++17 (GCC 7-32)](https://github.com/abhigyanshukla0810/cf/blob/HEAD/69/A%20-%20Young%20Physicist/solution.cpp) |
+| 75A | [Life Without Zeros](https://codeforces.com/contest/75/problem/A) | 1000 | [C++17 (GCC 7-32)](https://github.com/abhigyanshukla0810/cf/blob/HEAD/75/A%20-%20Life%20Without%20Zeros/solution.cpp) |
 | 94A | [Restoring Password](https://codeforces.com/contest/94/problem/A) | 900 | [C++17 (GCC 7-32)](https://github.com/abhigyanshukla0810/cf/blob/HEAD/94/A%20-%20Restoring%20Password/solution.cpp) |
 | 96A | [Football](https://codeforces.com/contest/96/problem/A) | 900 | [C++17 (GCC 7-32)](https://github.com/abhigyanshukla0810/cf/blob/HEAD/96/A%20-%20Football/solution.cpp) |
 | 102B | [Sum of Digits](https://codeforces.com/contest/102/problem/B) | 1000 | [C++17 (GCC 7-32)](https://github.com/abhigyanshukla0810/cf/blob/HEAD/102/B%20-%20Sum%20of%20Digits/solution.cpp) |
