@@ -6,7 +6,7 @@
 
 | Total Problems | Topics |
 |---|---|
-| 309 | 23 |
+| 310 | 23 |
 
 ---
 
@@ -28,7 +28,7 @@
 - [greedy](#greedy) (64)
 - [hashing](#hashing) (2)
 - [implementation](#implementation) (144)
-- [math](#math) (104)
+- [math](#math) (105)
 - [number theory](#number-theory) (15)
 - [probabilities](#probabilities) (1)
 - [schedules](#schedules) (2)
@@ -491,6 +491,7 @@
 | 507B | [Amr and Pins](https://codeforces.com/contest/507/problem/B) | 1400 | [C++17 (GCC 7-32)](https://github.com/abhigyanshukla0810/cf/blob/HEAD/507/B%20-%20Amr%20and%20Pins/solution.cpp) |
 | 546A | [Soldier and Bananas](https://codeforces.com/contest/546/problem/A) | 800 | [C++17 (GCC 7-32)](https://github.com/abhigyanshukla0810/cf/blob/HEAD/546/A%20-%20Soldier%20and%20Bananas/solution.cpp) |
 | 581A | [Vasya the Hipster](https://codeforces.com/contest/581/problem/A) | 800 | [C++17 (GCC 7-32)](https://github.com/abhigyanshukla0810/cf/blob/HEAD/581/A%20-%20Vasya%20the%20Hipster/solution.cpp) |
+| 598A | [Tricky Sum](https://codeforces.com/contest/598/problem/A) | 900 | [C++17 (GCC 7-32)](https://github.com/abhigyanshukla0810/cf/blob/HEAD/598/A%20-%20Tricky%20Sum/solution.cpp) |
 | 617A | [Elephant](https://codeforces.com/contest/617/problem/A) | 800 | [GNU C11](https://github.com/abhigyanshukla0810/cf/blob/HEAD/617/A%20-%20Elephant/solution.c) |
 | 630B | [Moore's Law](https://codeforces.com/contest/630/problem/B) | 1200 | [GNU C11](https://github.com/abhigyanshukla0810/cf/blob/HEAD/630/B%20-%20Moore's%20Law/solution.c) |
 | 630C | [Lucky Numbers](https://codeforces.com/contest/630/problem/C) | 1100 | [C++17 (GCC 7-32)](https://github.com/abhigyanshukla0810/cf/blob/HEAD/630/C%20-%20Lucky%20Numbers/solution.cpp) |
